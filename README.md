@@ -1,119 +1,105 @@
-<div align="center">
+# Hi, I'm Astha Parekh 👋
 
-# 👋 Hi, I'm Astha Parekh
+### Data Analyst | SQL | Python | Power BI | Excel
 
-### 📊 Data Analyst &nbsp;|&nbsp; 🤖 Machine Learning Enthusiast &nbsp;|&nbsp; 💻 Computer Engineer
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 
-🏅 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**
+I'm a Computer Engineering graduate with **1.5 years of experience in Frontend Development**, where I built responsive React.js applications, worked on an admin panel and integrated API data. I now focus on **Data Analytics**, bringing that development background to my work with data.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/astha-parekh-0b9355239/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/AsthaParekh153)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asthaparekh153@gmail.com)
+I like cleaning messy datasets, spotting trends and building dashboards that help people make better decisions.
 
-</div>
-
----
-
-## 🚀 About Me
-
-I'm a **Data Analyst** with a B.E. in Computer Engineering and **1.5 years of professional experience in Frontend Development** with React.js. I turn raw data into **clear insights** and **interactive dashboards** that support better business decisions.
-
-- 🔍 **What I do:** data cleaning, exploratory data analysis, statistical analysis and visualization
-- 📈 **What I build:** dashboards in Power BI and Excel, analyses in Python and SQL
-- 💡 **What sets me apart:** analytical skills backed by real development experience
+🔎 **Open to Data Analyst opportunities.**
 
 ---
 
-## 🛠️ Technical Skills
+## 👩‍💻 About Me
 
-| Area | Skills |
+- 🎓 B.E. in Computer Engineering, Gyanmanjari Institute of Technology
+- 💼 Former Frontend Developer at Tagloy Media Pvt. Ltd.
+- 📊 Currently taking a Data Science Course at Jason School, Pune
+- 🌱 Learning Machine Learning, Deep Learning and AI
+- 📜 Microsoft Certified: Power BI Data Analyst Associate (PL-300)
+
+---
+
+## 🛠️ Skills
+
+| Category | Skills |
 |---|---|
-| 🐍 **Programming** | Python, SQL (JOINs, Subqueries, Aggregate Functions), JavaScript |
-| 🔬 **Data Analysis** | Data Cleaning, Data Transformation, EDA, Statistical, Correlation and Trend Analysis |
-| 📊 **BI and Visualization** | Power BI (DAX, Power Query, Data Modeling), KPIs, Matplotlib, Seaborn |
-| 📗 **Excel** | Formulas, Pivot Tables, Pivot Charts, Slicers, Dashboards |
-| 🧮 **Libraries** | Pandas, NumPy, Scikit-learn |
-| 🤖 **Machine Learning** | Supervised and Unsupervised Learning, Regression, Classification, Model Evaluation, Deep Learning Fundamentals |
-| 🌐 **Web Development** | React.js, HTML, CSS, Tailwind CSS |
-| 🧰 **Tools** | Jupyter Notebook, Google Colab, VS Code, Git, GitHub |
+| 💻 Programming and Querying | Python, SQL |
+| 🐍 Python Libraries | Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn |
+| 📊 Business Intelligence | Power BI, DAX, Power Query, Data Modeling |
+| 📑 Spreadsheets and Reporting | Excel, Pivot Tables, Pivot Charts, Slicers |
+| 🔍 Data Analytics | Data Cleaning, Data Transformation, EDA, Statistical, Correlation and Trend Analysis |
+| 🤖 Machine Learning | Supervised and Unsupervised Learning, Regression, Classification |
+| 🧰 Tools | Jupyter Notebook, Google Colab, VS Code, Git, GitHub |
+| 🌐 Additional Technical Skills | React.js, JavaScript, HTML, CSS, Tailwind CSS |
 
 ---
 
 ## 📂 Featured Projects
 
-### 📊 Dashboards
+### 📱 1. Mobile Sales Analysis Dashboard
+- Tracked total sales, quantity, transactions and average sales with KPI cards.
+- Used Power Query and DAX to prepare data and build measures.
+- Visualized brand performance, monthly trends and customer behavior.
+- 🔗 [View repository](https://github.com/AsthaParekh153/PowerBI_Project)
 
-| Project | Highlights | Tools |
-|---|---|---|
-| 📱 [**Mobile Sales Analysis**](https://github.com/AsthaParekh153/PowerBI_Project) | Tracks sales, quantity and transactions, with brand, monthly and customer trends | Power BI, DAX, Power Query |
-| 🎬 [**Movie Industry Dashboard**](https://github.com/AsthaParekh153/PowerBI_Project) | Explores revenue, budget and ratings across **10,000+ movies** | Power BI, DAX, Power Query |
-| 🏠 [**Bengaluru House Price Analytics**](https://github.com/AsthaParekh153/Excel_Projects) | Compares prices and availability across **13,320 properties** | Excel, Pivot Tables |
-| 🦠 **COVID-19 Global Health Analysis** | Dashboard on global health data | Excel |
+### 🎬 2. Movie Industry Dashboard
+- Analyzed 10,000+ movie records on revenue, budget, popularity, ratings and runtime.
+- Built an interactive Power BI dashboard to identify industry trends.
+- 🔗 [View repository](https://github.com/AsthaParekh153/PowerBI_Project)
 
-### 🐍 Data Analysis and SQL
+### 🏠 3. Bengaluru House Price Analytics
+- Analyzed 13,320 property records for price and availability patterns.
+- Built an Excel dashboard comparing locations, BHKs and prices.
+- 🔗 [View repository](https://github.com/AsthaParekh153/Excel_Projects)
 
-| Project | Highlights | Tools |
-|---|---|---|
-| 🎥 [**Movie Data Analysis**](https://github.com/AsthaParekh153/Data_Analysis_Projects) | EDA on **10,866 records** covering profit, popularity and genres | Python |
-| 🍽️ [**Zomato Restaurant Analysis**](https://github.com/AsthaParekh153/Data_Analysis_Projects) | Trends in ratings, costs, online ordering and table booking | Python |
-| 🏘️ [**Boston Housing Analysis**](https://github.com/AsthaParekh153/Data_Analysis_Projects) | Correlation analysis of factors related to house prices | Python |
-| 🏦 [**Banking Management System**](https://github.com/AsthaParekh153/Sql_Project) | Customer and transaction database with **15 analytical queries** | SQL |
+### 🏦 4. Banking Management System
+- Developed a database for customer accounts and transaction records.
+- Ran 15 SQL queries using JOINs, subqueries and aggregate functions.
+- 🔗 [View repository](https://github.com/AsthaParekh153/Sql_Project)
 
-### 🤖 Machine Learning
+### 🐍 5. Python Data Analysis
+- **Movie Data:** cleaned and explored 10,866 records on budget, profit and genres.
+- **Zomato Restaurants:** studied ratings, costs, online ordering and table booking.
+- **Boston Housing:** examined correlations between house prices and related variables.
+- 🔗 [View repository](https://github.com/AsthaParekh153/Data_Analysis_Projects)
 
-- 🏥 **Medical Insurance Cost Prediction**
-- 📞 **Telecom Customer Churn Prediction**
+**➕ More projects:** COVID-19 Global Health Analysis Dashboard, Medical Insurance Cost Prediction, Telecom Customer Churn Prediction, Human Resource Analytics
+
 ---
 
 ## 💼 Professional Experience
 
-**Frontend Developer** · Tagloy Media Pvt. Ltd., Pune · *Oct 2024 – Jul 2025*
-- ⚡ Built responsive React.js applications and improved performance with code splitting and lazy loading
-- 🌐 Co-developed the official St.Fox website in a two-member team
+**Frontend Developer** | Tagloy Media Pvt. Ltd., Pune 📅 Oct 2024 – Jul 2025
+- Built responsive web applications with React.js, JavaScript and Tailwind CSS.
+- Integrated API data and improved performance with code splitting and lazy loading.
+- Co-developed the St.Fox official website in a two-member team.
 
-**Frontend Developer Trainee** · Tagloy Media Pvt. Ltd., Pune · *Jul 2024 – Sep 2024*
-- 🖥️ Developed the Tagtalk Admin Panel for a digital out-of-home (DOOH) advertising platform
+**Frontend Developer Trainee** | Tagloy Media Pvt. Ltd., Pune 📅 Jul 2024 – Sep 2024
+- Developed the Tagtalk Admin Panel with reusable, validated forms.
 
-**Frontend Developer Intern** · Meetanshi Technologies LLP, Bhavnagar · *Jan 2024 – Apr 2024*
-- 🌦️ Built a real-time weather application using React.js and external APIs
-
----
-
-## 🎓 Education
-
-- 📘 **Data Science Course**, Jason School, Pune · *Apr 2026 – Present*
-- 🎓 **B.E. in Computer Engineering**, Gyanmanjari Institute of Technology, Bhavnagar · *2020 – 2024*
-
-## 🏆 Certifications
-
-- 🏅 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)**, 2026
-- 📊 Power BI Course (Skill Course)
-- 🐍 Data Science Essentials with Python, Cisco Networking Academy
-- 🧑‍💻 Python for Beginners, Simplilearn SkillUp
-- ☁️ Innovating with Google Cloud AI, Simplilearn SkillUp
+**Frontend Developer Intern** | Meetanshi Technologies LLP, Bhavnagar 📅 Jan 2024 – Apr 2024
+- Built a React.js weather application using external APIs.
 
 ---
 
-## 🌱 Currently Learning
+## 🎓 Education and Certification
 
-🤖 Machine Learning &nbsp;•&nbsp; 🧠 Deep Learning &nbsp;•&nbsp; ✨ Artificial Intelligence
-
-**🗣️ Languages:** English, Gujarati, Hindi
+- **B.E. in Computer Engineering**, Gyanmanjari Institute of Technology, Bhavnagar 📅 Jun 2020 – Jul 2024
+- **Data Science Course**, Jason School, Pune 📅 Apr 2026 – Present
+- **Power BI Data Analyst Associate (PL-300)**, Microsoft 📅 2026
 
 ---
 
-<div align="center">
+## 🤝 Connect With Me
 
-### 🤝 Let's Connect!
-
-I'm open to **Data Analyst opportunities** and collaborations.
-
-💼 **LinkedIn:** [linkedin.com/in/astha-parekh-0b9355239](https://www.linkedin.com/in/astha-parekh-0b9355239/)
-
-🐙 **GitHub:** [github.com/AsthaParekh153](https://github.com/AsthaParekh153)
-
-📧 **Email:** [asthaparekh153@gmail.com](mailto:asthaparekh153@gmail.com)
-
-⭐ *Always learning, building and exploring data!* ⭐
-
-</div>
+- 📧 **Email:** [asthaparekh153@gmail.com](mailto:asthaparekh153@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/astha-parekh-0b9355239](https://www.linkedin.com/in/astha-parekh-0b9355239/)
+- 🐙 **GitHub:** [github.com/AsthaParekh153](https://github.com/AsthaParekh153)
