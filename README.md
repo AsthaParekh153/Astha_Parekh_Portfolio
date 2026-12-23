@@ -63,8 +63,6 @@ I'm a **Data Analyst** with a B.E. in Computer Engineering and **1.5 years of pr
 
 - 🏥 **Medical Insurance Cost Prediction**
 - 📞 **Telecom Customer Churn Prediction**
-- 👥 **Human Resource Analytics**
-
 ---
 
 ## 💼 Professional Experience
