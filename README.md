@@ -13,7 +13,7 @@ I'm a Computer Engineering graduate with **1.5 years of experience in Frontend D
 
 I like cleaning messy datasets, spotting trends and building dashboards that help people make better decisions.
 
-🔎 **Open to opportunities as a:** 📊 Data Analyst  •  📈 Analytics Professional  •  ⚡ Power BI Developer  •  🛠️ Data Engineer
+🔎 **Open to opportunities as a:** 📊 Data Analyst  •  ⚡ Power BI Developer  •  🛠️ Data Engineer
 
 ---
 
