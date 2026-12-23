@@ -71,7 +71,7 @@ I like cleaning messy datasets, spotting trends and building dashboards that hel
 - **Boston Housing:** examined correlations between house prices and related variables.
 - 🔗 [View repository](https://github.com/AsthaParekh153/Data_Analysis_Projects)
 
-**➕ More projects:** COVID-19 Global Health Analysis Dashboard, Medical Insurance Cost Prediction, Telecom Customer Churn Prediction, Human Resource Analytics
+**➕ More projects:** COVID-19 Global Health Analysis Dashboard, Medical Insurance Cost Prediction, Telecom Customer Churn Prediction
 
 ---
 
