@@ -13,7 +13,7 @@ I'm a Computer Engineering graduate with **1.5 years of experience in Frontend D
 
 I like cleaning messy datasets, spotting trends and building dashboards that help people make better decisions.
 
-🔎 **Open to Data Analyst opportunities.**
+🔎 **Open to opportunities as a:** 📊 Data Analyst  •  📈 Analytics Professional  •  ⚡ Power BI Developer  •  🛠️ Data Engineer
 
 ---
 
@@ -90,11 +90,20 @@ I like cleaning messy datasets, spotting trends and building dashboards that hel
 
 ---
 
-## 🎓 Education and Certification
+## 🎓 Education 
 
 - **B.E. in Computer Engineering**, Gyanmanjari Institute of Technology, Bhavnagar 📅 Jun 2020 – Jul 2024
 - **Data Science Course**, Jason School, Pune 📅 Apr 2026 – Present
-- **Power BI Data Analyst Associate (PL-300)**, Microsoft 📅 2026
+
+
+---
+
+## 🏆 Certifications
+- **🏅 Microsoft Certified: Power BI Data Analyst Associate (PL-300)**, 2026
+- 📊 Power BI Course (Skill Course)
+- 🐍 Data Science Essentials with Python, Cisco Networking Academy
+- 🧑‍💻 Python for Beginners, Simplilearn SkillUp
+- ☁️ Innovating with Google Cloud AI, Simplilearn SkillUp
 
 ---
 
